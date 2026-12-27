@@ -1,0 +1,13 @@
+#include<stdio.h>
+double maximum_of_3_values(double a,double b,double c){
+    double result=a;
+    if(b>result)
+    result=b;
+    if(c>result)
+    result=c;
+    printf("%lf",result);
+}
+int main(){
+    maximum_of_3_values(5.3221078,6.3124567,7.1234567);
+    return 0;
+}   
